@@ -13,6 +13,7 @@ Meal Prep Ideas: Recommends recipes based on nutritional goals and dietary prefe
 Grocery Lists: Generates downloadable CSV shopping lists for meal preparation.
 RAG Integration: Uses FAISS to retrieve information from fitness and nutrition PDFs.
 Streamlit Interface: Allows users to interact with Flex through a chatbot.
+
 Technologies Used
 Throughout this project, I worked with:
 
@@ -24,6 +25,7 @@ FAISS
 RAG
 PyCharm
 GitHub
+
 Project Files
 app.py - Streamlit chatbot interface.
 fitness_agent_logic.py - AI agent logic and RAG retrieval.
@@ -32,6 +34,7 @@ build_faiss_index.py - Creates the FAISS database from PDF documents.
 rag_files/ - Contains my fitness and nutrition reference documents.
 faiss_index/ - Stores the FAISS vector database.
 requirements.txt - Lists the required Python libraries.
+
 How to Run Flex
 Download or clone this repository.
 
